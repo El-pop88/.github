@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phantom Secure</string>
+    
+    <!-- Tabs -->
+    <string name="tab_search">بحث</string>
+    <string name="tab_spider">Spider</string>
+    <string name="tab_knight">Knight Jump</string>
+    <string name="tab_settings">الإعدادات</string>
+    
+    <!-- Menu -->
+    <string name="action_clear_cache">مسح الذاكرة المؤقتة</string>
+    <string name="action_about">حول</string>
+    
+    <!-- Messages -->
+    <string name="cache_cleared">تم مسح الذاكرة المؤقتة بنجاح</string>
+    <string name="about_title">حول Phantom Secure</string>
+    <string name="about_message">نظام متقدم للبحث والاتصال الآمن\n\nالميزات:\n• عمل محلي بذاكرة مشفرة\n• تقنية Knight Jump للتخفي\n• محرك Spider للزحف الآمن\n• مسح الآثار تلقائياً\n• ملفات تعريف وهمية\n\nالإصدار: 1.0.0</string>
+    
+    <!-- Search Fragment -->
+    <string name="search_hint">ابحث هنا...</string>
+    <string name="search_button">بحث</string>
+    <string name="search_local">بحث محلي</string>
+    <string name="search_online">بحث عبر الإنترنت</string>
+    <string name="no_results">لا توجد نتائج</string>
+    <string name="searching">جاري البحث...</string>
+    
+    <!-- Spider Fragment -->
+    <string name="spider_url_hint">أدخل URL للزحف</string>
+    <string name="spider_start">بدء الزحف</string>
+    <string name="spider_stop">إيقاف</string>
+    <string name="spider_max_depth">العمق الأقصى:</string>
+    <string name="spider_max_pages">الحد الأقصى للصفحات:</string>
+    <string name="spider_use_proxy">استخدام Proxy</string>
+    <string name="spider_extract_data">استخراج البيانات</string>
+    <string name="spider_status">الحالة: %s</string>
+    <string name="spider_progress">التقدم: %d/%d</string>
+    
+    <!-- Knight Fragment -->
+    <string name="knight_create_path">إنشاء مسار جديد</string>
+    <string name="knight_execute">تنفيذ طلب</string>
+    <string name="knight_url_hint">أدخل URL</string>
+    <string name="knight_min_hops">الحد الأدنى للقفزات:</string>
+    <string name="knight_max_hops">الحد الأقصى للقفزات:</string>
+    <string name="knight_paths">المسارات المحفوظة</string>
+    <string name="knight_no_paths">لا توجد مسارات</string>
+    
+    <!-- Settings Fragment -->
+    <string name="settings_general">عام</string>
+    <string name="settings_security">الأمان</string>
+    <string name="settings_network">الشبكة</string>
+    <string name="settings_storage">التخزين</string>
+    <string name="settings_auto_clean">تنظيف تلقائي</string>
+    <string name="settings_clean_interval">فترة التنظيف (أيام)</string>
+    <string name="settings_max_cache">الحد الأقصى للذاكرة المؤقتة (MB)</string>
+    <string name="settings_use_proxy">استخدام Proxy افتراضياً</string>
+    <string name="settings_auto_rotate">تدوير Proxies تلقائياً</string>
+    <string name="settings_knight_enabled">تفعيل Knight Jump</string>
+    <string name="settings_enable_logging">تفعيل السجلات</string>
+    <string name="settings_auto_delete_logs">حذف السجلات تلقائياً</string>
+    <string name="settings_storage_used">المساحة المستخدمة: %s</string>
+    <string name="settings_clear_all">مسح جميع البيانات</string>
+    
+    <!-- Common -->
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="save">حفظ</string>
+    <string name="loading">جاري التحميل...</string>
+    <string name="error">خطأ</string>
+    <string name="success">نجح</string>
+    <string name="confirm">تأكيد</string>
+    <string name="warning">تحذير</string>
+</resources>
